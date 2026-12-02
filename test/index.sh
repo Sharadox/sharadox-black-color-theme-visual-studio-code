@@ -38,7 +38,7 @@ for rule in theme.get("tokenColors", []):
 for key, value in colors.items():
     if not re.fullmatch(r"#([0-9A-Fa-f]{3,4}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})", value):
         problems.append(f"{key}: invalid color {value}")
-    if value.upper() in ("#FFFFFF1A", "#999999", "#0000001A", "#2EA043", "#F85149", "#0078D4", "#00FF001A", "#FF00001A"):
+    if value.upper() in ("#FFFFFF1A", "#999999", "#0000001A", "#2EA043", "#F85149", "#0078D4", "#0A84FF", "#0A84FF26", "#00FF001A", "#FF00001A"):
         problems.append(f"{key}: old value {value}")
 print("; ".join(problems) or "valid")
 PYTHON
