@@ -19,11 +19,9 @@ Sharadox Black, the user's minimalist dark color theme for VS Code, published on
   period. Commit email: `39776725+MicaelPiresCom@users.noreply.github.com`.
 
 ## Palette (the user's style rules, shared with their desktop)
-- Highlights and borders: white at 15% (`#FFFFFF26`). Floating surfaces (menus, command palette, widgets,
-  notifications): black at 85% (`#000000D9`). Pages stay opaque `#000000`.
+- Highlights, borders, selections and find matches: white at 15% (`#FFFFFF26`), in the editor and the terminal.
+- Floating surfaces (menus, command palette, widgets, notifications): black at 85% (`#000000D9`). Pages stay opaque
+  `#000000`.
 - Text `#FFFFFF`; secondary text and icons `#A1A1A1`.
-- Selections and find matches: magenta `#FF00FF` with white text, `#FF00FF26` in the editor, solid in the terminal.
-  List and menu selections are interface items: white at 15%.
-- Red `#FF453A` (errors, deletions), yellow `#FFD60A` (warnings, modifications), cyan `#00FFFF` (information, links),
-  green `#30D158` (additions, passed); 15% for their backgrounds.
-- Syntax token colors are VS Code's Dark+ defaults on purpose.
+- No custom red, yellow, green, blue or magenta: the few colored values (gutter marks, inline chat diff) and the syntax
+  token colors (Dark+) are as in the original theme, on purpose (user decision 2026-12-02).
